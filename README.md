@@ -30,7 +30,7 @@ I enjoy building technology-driven solutions, automating workflows, and explorin
 - Worked on data preprocessing and model development.
 
 **Co-Founder & Chief Business Officer | C Square**
-*Aug 2025 – Present*
+*Aug 2025 – Aug 2026*
 
 - Part of a student-led carbon credit startup.
 - Drive business strategy, sales, and partnership opportunities.
@@ -45,7 +45,7 @@ I enjoy building technology-driven solutions, automating workflows, and explorin
 KJ Somaiya School of Engineering, Mumbai
 CGPA: 9.8/10
 
-**International Semester Exchange**
+**International Semester Exchange in Semester 6**
 Université de Technologie de Troyes (UTT), France
 Jan 2026 – Jun 2026 | GPA: 4.92/5
 
@@ -73,17 +73,6 @@ Developed an AI-powered tool for semantic search and summarization of legal docu
 **Databases:** MongoDB, PostgreSQL, OracleDB
 
 **AI/ML:** PyTorch, PyTorch Geometric, TensorFlow, OpenCV, NumPy, Pandas, Generative AI and LLM applications
-
----
-
-## 🏆 Achievements & Leadership
-
-- 2nd Place & Internship Offer – Brained Neurathon Hackathon 2025
-- Best App – Google Search AppSheet Hackathon
-- Top 5 Finalist – TSEC AI/ML Hackathon
-- Team Lead – Smart India Hackathon 2024–25 & 2025–26; qualified through college rounds
-- General Secretary – Econ MUN 2025
-- Joint Secretary, Rotaract Club of Bombay Uptown
 
 ---
 
